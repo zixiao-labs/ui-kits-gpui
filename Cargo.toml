@@ -1,0 +1,39 @@
+[workspace]
+members = ["preview"]
+default-members = [".", "preview"]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+authors = ["Zixiao Laboratories"]
+license = "MIT"
+repository = "https://github.com/zixiao-labs/ui-kits-gpui"
+
+[workspace.dependencies]
+gpui = "0.3"
+
+[package]
+name = "zixiao-ui-kits-gpui"
+description = "Zixiao Laboratories UI Kits: seven visual styles for native GPUI applications"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+keywords = ["gpui", "gui", "desktop", "components", "theme"]
+categories = ["gui"]
+include = ["src/**", "LICENSE", "LICENSE-LUCIDE", "README.md"]
+
+[dependencies]
+gpui.workspace = true
+gpui-base = "1.1"
+gpui-component = "1.1"
+gpui-kit-assets = "1.1"
+jiff = "1"
+material-colors = "0.5"
+
+[profile.dev]
+debug = 0
